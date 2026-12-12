@@ -1,0 +1,2530 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261211171957LGUHMR</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261211171957TGNWQA</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>TRAVEL SMART, TRAVEL GREEN!</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_subtitle</key>
+    <value>CDD</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>Lucia García Carreras</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>Tarea del curso</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1797096850901</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mxk89x8v-zn8hcx585</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>TRAVEL SMART, TRAVEL GREEN !</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TRAVEL SMART, TRAVEL GREEN !</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>TRAVEL SMART, TRAVEL GREEN !</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxk89x8v-zn8hcx585</odePageId>
+      <odeBlockId>block-mxk8akqs-iq1cacfyf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxk89x8v-zn8hcx585</odePageId>
+          <odeBlockId>block-mxk8akqs-iq1cacfyf</odeBlockId>
+          <odeIdeviceId>idevice-1797068681091-8p09xrukz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3 style="text-align: center;"><span style="font-size: 14pt;"><strong>Open Educational Resource · English · 3.º ESO</strong></span></h3>
+<h3 style="text-align: center;"><br /><span style="font-size: 24pt; color: #34495e;"><strong>TRAVEL SMART,</strong></span><br /><span style="font-size: 24pt; color: #34495e;"><strong>TRAVEL GREEN!</strong></span></h3>
+<h3 style="text-align: center;"><br /><span style="color: #169179;"><em>Plan a sustainable city break. Become a young travel designer: compare European destinations, plan a three-day trip and create a useful guide in English while respecting people, culture and the planet.</em></span></h3>
+<table border="1" style="width: 99.9589%;">
+<tbody>
+<tr>
+<td style="width: 24.9897%;">8 sessions x 55 minutes</td>
+<td style="width: 24.9897%;">Teams of 3-4</td>
+<td style="width: 24.9897%;">Digital &amp; Printed guide</td>
+<td style="width: 24.9897%;">Oral presentation 3 - 5 minutes</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797068681091-8p09xrukz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3 style=\"text-align: center;\"><span style=\"font-size: 14pt;\"><strong>Open Educational Resource · English · 3.º ESO</strong></span></h3>\n<h3 style=\"text-align: center;\"><br /><span style=\"font-size: 24pt; color: #34495e;\"><strong>TRAVEL SMART,</strong></span><br /><span style=\"font-size: 24pt; color: #34495e;\"><strong>TRAVEL GREEN!</strong></span></h3>\n<h3 style=\"text-align: center;\"><br /><span style=\"color: #169179;\"><em>Plan a sustainable city break. Become a young travel designer: compare European destinations, plan a three-day trip and create a useful guide in English while respecting people, culture and the planet.</em></span></h3>\n<table border=\"1\" style=\"width: 99.9589%;\">\n<tbody>\n<tr>\n<td style=\"width: 24.9897%;\">8 sessions x 55 minutes</td>\n<td style=\"width: 24.9897%;\">Teams of 3-4</td>\n<td style=\"width: 24.9897%;\">Digital &amp; Printed guide</td>\n<td style=\"width: 24.9897%;\">Oral presentation 3 - 5 minutes</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8el2p-i7s31d8ng</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>0. WELCOME</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>0. WELCOME</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>0. WELCOME</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8el2p-i7s31d8ng</odePageId>
+      <odeBlockId>block-mxj8m3yl-dfyx6gsqq</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8el2p-i7s31d8ng</odePageId>
+          <odeBlockId>block-mxj8m3yl-dfyx6gsqq</odeBlockId>
+          <odeIdeviceId>idevice-1797008753036-cgaonnfst</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="font-size: 18pt; background-color: #ecf0f1; color: #34495e;"><strong>Your learning journey starts here</strong></span><br /><span style="font-size: 18pt; background-color: #ecf0f1; color: #34495e;"><strong>Welcome, travellers!</strong></span></p>
+<p style="text-align: center;"><br />Your school wants to encourage responsible tourism. Your team will design a three-day trip to a European city and create a guide for other teenagers.</p>
+<p><strong>What will you learn? </strong></p>
+<p>Understand travel information, compare places, make plans, give advice and communicate in English.<br /><strong>How will you work?</strong></p>
+<p>Individually, in pairs and in heterogeneous teams of 3–4. Everyone contributes.<br /><strong>What will you create?</strong></p>
+<p>A digital or printed sustainable travel guide and a 3–5-minute oral presentation.<br /></p>
+<p><em>Driving question: “How can we explore the world and protect it at the same time?”</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797008753036-cgaonnfst","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"font-size: 18pt; background-color: #ecf0f1; color: #34495e;\"><strong>Your learning journey starts here</strong></span><br /><span style=\"font-size: 18pt; background-color: #ecf0f1; color: #34495e;\"><strong>Welcome, travellers!</strong></span></p>\n<p style=\"text-align: center;\"><br />Your school wants to encourage responsible tourism. Your team will design a three-day trip to a European city and create a guide for other teenagers.</p>\n<p><strong>What will you learn? </strong></p>\n<p>Understand travel information, compare places, make plans, give advice and communicate in English.<br /><strong>How will you work?</strong></p>\n<p>Individually, in pairs and in heterogeneous teams of 3–4. Everyone contributes.<br /><strong>What will you create?</strong></p>\n<p>A digital or printed sustainable travel guide and a 3–5-minute oral presentation.<br /></p>\n<p><em>Driving question: “How can we explore the world and protect it at the same time?”</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8esp0-ekk3hm8vg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>1. THE CHALLENGE</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. THE CHALLENGE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>1. THE CHALLENGE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8esp0-ekk3hm8vg</odePageId>
+      <odeBlockId>block-mxj8pzng-lhr0v5uzf</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8esp0-ekk3hm8vg</odePageId>
+          <odeBlockId>block-mxj8pzng-lhr0v5uzf</odeBlockId>
+          <odeIdeviceId>idevice-1797008934074-j3uj18d5r</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="font-size: 18pt; color: #34495e;"><strong>THE CHALLENGE AND THE FINAL PRODUCT</strong></span><br /></p>
+<p style="text-align: justify;">Your team is a group of young travel designers. Plan a three-day visit to one European city and help other teenagers travel more responsibly.</p>
+<p><span style="color: #34495e;"><strong>Your guide must include</strong></span><br />A clear title and a short introduction to the destination.<br />A map or simple route showing the places you will visit.<br />A three-day itinerary with approximate times and activities.<br />Transport suggestions and reasons for your choices.<br />At least five practical sustainability tips (draft ten first).<br />Useful information for teenagers and a short conclusion.<br />Credits for images, maps, audio, video and other materials you did not create.</p>
+<p></p>
+<p><strong>TEAM ROLES AND RESPONSIBILITY</strong></p>
+<p><strong>1. Coordinator:  </strong>Organises deadlines and checks that everyone participates.</p>
+<p><strong>2. Researcher: </strong>Finds information and checks reliability, dates and sources.</p>
+<p><strong>3. Language Editor: </strong>Checks vocabulary, grammar, spelling and clarity.</p>
+<p><strong>4. Digital Designer: </strong>Organises the guide and presentation; responsibilities can rotate.</p>
+<p><br /></p>
+<p><br /></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797008934074-j3uj18d5r","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"font-size: 18pt; color: #34495e;\"><strong>THE CHALLENGE AND THE FINAL PRODUCT</strong></span><br /></p>\n<p style=\"text-align: justify;\">Your team is a group of young travel designers. Plan a three-day visit to one European city and help other teenagers travel more responsibly.</p>\n<p><span style=\"color: #34495e;\"><strong>Your guide must include</strong></span><br />A clear title and a short introduction to the destination.<br />A map or simple route showing the places you will visit.<br />A three-day itinerary with approximate times and activities.<br />Transport suggestions and reasons for your choices.<br />At least five practical sustainability tips (draft ten first).<br />Useful information for teenagers and a short conclusion.<br />Credits for images, maps, audio, video and other materials you did not create.</p>\n<p></p>\n<p><strong>TEAM ROLES AND RESPONSIBILITY</strong></p>\n<p><strong>1. Coordinator:  </strong>Organises deadlines and checks that everyone participates.</p>\n<p><strong>2. Researcher: </strong>Finds information and checks reliability, dates and sources.</p>\n<p><strong>3. Language Editor: </strong>Checks vocabulary, grammar, spelling and clarity.</p>\n<p><strong>4. Digital Designer: </strong>Organises the guide and presentation; responsibilities can rotate.</p>\n<p><br /></p>\n<p><br /></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8ezck-03z89e69p</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>2. WELCOME TRAVELLERS</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. WELCOME TRAVELLERS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>2. WELCOME TRAVELLERS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8ezck-03z89e69p</odePageId>
+      <odeBlockId>block-mxj94lh8-ujsgguzu3</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8ezck-03z89e69p</odePageId>
+          <odeBlockId>block-mxj94lh8-ujsgguzu3</odeBlockId>
+          <odeIdeviceId>idevice-1797009615547-mcsdpvbzb</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Session 1 · 55 minutes · Pairs and individual reflection</strong></p>
+<p>Look at different ways of travelling. Which options seem more sustainable? Explain why.</p>
+<p><span style="color: #34495e;"><strong>Think – pair – share</strong></span><br />Which ways of travelling may produce less pollution?<br />How can visitors respect local people and culture?<br />What can teenagers do to reduce waste?</p>
+<p></p>
+<p><br /><strong>Language support</strong></p>
+<p><br /><em>“I think … is more sustainable because …”</em><br /><em>“In my opinion, travellers should …”</em><br /><em>“We shouldn't … because …”</em></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797009615547-mcsdpvbzb","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Session 1 · 55 minutes · Pairs and individual reflection</strong></p>\n<p>Look at different ways of travelling. Which options seem more sustainable? Explain why.</p>\n<p><span style=\"color: #34495e;\"><strong>Think – pair – share</strong></span><br />Which ways of travelling may produce less pollution?<br />How can visitors respect local people and culture?<br />What can teenagers do to reduce waste?</p>\n<p></p>\n<p><br /><strong>Language support</strong></p>\n<p><br /><em>“I think … is more sustainable because …”</em><br /><em>“In my opinion, travellers should …”</em><br /><em>“We shouldn't … because …”</em></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxj8ezck-03z89e69p</odePageId>
+      <odeBlockId>block-mxj969c5-jh16w3xof</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8ezck-03z89e69p</odePageId>
+          <odeBlockId>block-mxj969c5-jh16w3xof</odeBlockId>
+          <odeIdeviceId>idevice-1797009693122-vwem47xn7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Quick diagnostic</strong></p>
+<p>1. Write five words about travel or the environment.</p>
+<p>2. Complete: Travellers should ______. Travellers shouldn't ______.</p>
+<p>3. Name one way to check if a website is reliable.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797009693122-vwem47xn7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Quick diagnostic</strong></p>\n<p>1. Write five words about travel or the environment.</p>\n<p>2. Complete: Travellers should ______. Travellers shouldn't ______.</p>\n<p>3. Name one way to check if a website is reliable.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8f85n-ort1dub0l</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>3. CHOOSE YOUR DESTINATION</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. CHOOSE YOUR DESTINATION</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>3. CHOOSE YOUR DESTINATION</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>3. CHOOSE YOUR DESTINATION</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8f85n-ort1dub0l</odePageId>
+      <odeBlockId>block-mxk85k6w-jwi9u2s4y</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8f85n-ort1dub0l</odePageId>
+          <odeBlockId>block-mxk85k6w-jwi9u2s4y</odeBlockId>
+          <odeIdeviceId>idevice-1797068447093-te7tp6mvu</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <div class="exe-text-activity"><p><strong>Session 2 · 55 minutes · Individual and pairs</strong></p>
+<p>Read short information sheets about three European cities. Find attractions, public transport, cultural activities and accessible options. Compare two destinations and justify your choice.</p>
+<p><span style="color: #34495e;"><strong>Research table</strong></span></p>
+<table border="1" style="width: 99.9791%; height: 196.8px;">
+<tbody>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px;"><strong>QUESTION</strong></td>
+<td style="width: 33.312%; text-align: center; height: 32.8px;"><strong>CITY A</strong></td>
+<td style="width: 33.3133%; text-align: center; height: 32.8px;"><strong>CITY B</strong></td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px;">What can teenagers visit?</td>
+<td style="width: 33.312%; height: 32.8px;"><br /></td>
+<td style="width: 33.3133%; height: 32.8px;"><br /></td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px;">What public transport is available?</td>
+<td style="width: 33.312%; height: 32.8px;"><br /></td>
+<td style="width: 33.3133%; height: 32.8px;"><br /></td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px;">What local culture can visitors discover?</td>
+<td style="width: 33.312%; height: 32.8px;"><br /></td>
+<td style="width: 33.3133%; height: 32.8px;"><br /></td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px;">What sustainable options can you find?</td>
+<td style="width: 33.312%; height: 32.8px;"><br /></td>
+<td style="width: 33.3133%; height: 32.8px;"><br /></td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 33.312%; height: 32.8px;">Sources and date checked</td>
+<td style="width: 33.312%; height: 32.8px;"><br /></td>
+<td style="width: 33.3133%; height: 32.8px;"></td>
+</tr>
+</tbody>
+</table><div class="iDevice_buttons feedback-button js-required"><input type="button" class="feedbacktooglebutton" value="Mostrar retroalimentación" data-text-a="Mostrar retroalimentación" data-text-b="Mostrar retroalimentación"></div><div class="feedback js-feedback js-hidden" style="display: none;"><p><strong>Useful language</strong><br />“City A is cheaper / greener / more accessible than City B.” · “The best option is … because …” · “According to the official website …”</p>
+<p><em><strong>Remember: </strong></em>compare reliable sources. Prioritise official tourism, public transport and heritage websites. Record the title, organisation, URL and date accessed.<br /><em><strong>Evidence: </strong></em>comparison table and chosen destination. Support: graded texts, images, optional audio and glossary.</p></div></div>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797068447093-te7tp6mvu","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<div class=\"exe-text-activity\"><p><strong>Session 2 · 55 minutes · Individual and pairs</strong></p>\n<p>Read short information sheets about three European cities. Find attractions, public transport, cultural activities and accessible options. Compare two destinations and justify your choice.</p>\n<p><span style=\"color: #34495e;\"><strong>Research table</strong></span></p>\n<table border=\"1\" style=\"width: 99.9791%; height: 196.8px;\">\n<tbody>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px;\"><strong>QUESTION</strong></td>\n<td style=\"width: 33.312%; text-align: center; height: 32.8px;\"><strong>CITY A</strong></td>\n<td style=\"width: 33.3133%; text-align: center; height: 32.8px;\"><strong>CITY B</strong></td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px;\">What can teenagers visit?</td>\n<td style=\"width: 33.312%; height: 32.8px;\"><br /></td>\n<td style=\"width: 33.3133%; height: 32.8px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px;\">What public transport is available?</td>\n<td style=\"width: 33.312%; height: 32.8px;\"><br /></td>\n<td style=\"width: 33.3133%; height: 32.8px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px;\">What local culture can visitors discover?</td>\n<td style=\"width: 33.312%; height: 32.8px;\"><br /></td>\n<td style=\"width: 33.3133%; height: 32.8px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px;\">What sustainable options can you find?</td>\n<td style=\"width: 33.312%; height: 32.8px;\"><br /></td>\n<td style=\"width: 33.3133%; height: 32.8px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 33.312%; height: 32.8px;\">Sources and date checked</td>\n<td style=\"width: 33.312%; height: 32.8px;\"><br /></td>\n<td style=\"width: 33.3133%; height: 32.8px;\"></td>\n</tr>\n</tbody>\n</table><div class=\"iDevice_buttons feedback-button js-required\"><input type=\"button\" class=\"feedbacktooglebutton\" value=\"Mostrar retroalimentación\" data-text-a=\"Mostrar retroalimentación\" data-text-b=\"Mostrar retroalimentación\"></div><div class=\"feedback js-feedback js-hidden\" style=\"display: none;\"><p><strong>Useful language</strong><br />“City A is cheaper / greener / more accessible than City B.” · “The best option is … because …” · “According to the official website …”</p>\n<p><em><strong>Remember: </strong></em>compare reliable sources. Prioritise official tourism, public transport and heritage websites. Record the title, organisation, URL and date accessed.<br /><em><strong>Evidence: </strong></em>comparison table and chosen destination. Support: graded texts, images, optional audio and glossary.</p></div></div>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":"<p><strong>Useful language</strong><br />“City A is cheaper / greener / more accessible than City B.” · “The best option is … because …” · “According to the official website …”</p>\n<p><em><strong>Remember: </strong></em>compare reliable sources. Prioritise official tourism, public transport and heritage websites. Record the title, organisation, URL and date accessed.<br /><em><strong>Evidence: </strong></em>comparison table and chosen destination. Support: graded texts, images, optional audio and glossary.</p>"}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8ft1s-94buntr3x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>4. LET´S MAKE A PLAN</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. LET´S MAKE A PLAN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>4. LET´S MAKE A PLAN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8ft1s-94buntr3x</odePageId>
+      <odeBlockId>block-mxk8f3qe-x4orrt2zj</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8ft1s-94buntr3x</odePageId>
+          <odeBlockId>block-mxk8f3qe-x4orrt2zj</odeBlockId>
+          <odeIdeviceId>idevice-1797068892325-z8muhj8b1</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Session 3 · 55 minutes · Heterogeneous teams of 3–4</strong></p>
+<p>Decide how to travel, where to stay and which activities to include. Each member must suggest at least one idea. Record the team's reasons and agreements.</p>
+<p></p>
+<ul>
+<li>Our destination</li>
+<li>How will we get there?</li>
+<li>Where could we stay? What should we consider?</li>
+<li>Three activities we want to include</li>
+<li>Why is our plan responsible?</li>
+</ul>
+<p></p>
+<p><strong>Negotiation phrases</strong></p>
+<p><em>“We could …”</em><br /><em>“Why don't we …?” / “What about …?”</em><br /><em>“I agree because …” / “I see your point, but …”</em><br /><em>“Let's choose … because …”</em></p>
+<p><br /><strong>Evidence: </strong>team decision record. Digital tool: shared document or mural approved by the school; paper alternative available.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797068892325-z8muhj8b1","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Session 3 · 55 minutes · Heterogeneous teams of 3–4</strong></p>\n<p>Decide how to travel, where to stay and which activities to include. Each member must suggest at least one idea. Record the team's reasons and agreements.</p>\n<p></p>\n<ul>\n<li>Our destination</li>\n<li>How will we get there?</li>\n<li>Where could we stay? What should we consider?</li>\n<li>Three activities we want to include</li>\n<li>Why is our plan responsible?</li>\n</ul>\n<p></p>\n<p><strong>Negotiation phrases</strong></p>\n<p><em>“We could …”</em><br /><em>“Why don't we …?” / “What about …?”</em><br /><em>“I agree because …” / “I see your point, but …”</em><br /><em>“Let's choose … because …”</em></p>\n<p><br /><strong>Evidence: </strong>team decision record. Digital tool: shared document or mural approved by the school; paper alternative available.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8fxxd-4fqoscpue</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>5. THREE DAYS IN ONE CITY</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. THREE DAYS IN ONE CITY</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>5. THREE DAYS IN ONE CITY</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>5. THREE DAYS IN ONE CITY</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8fxxd-4fqoscpue</odePageId>
+      <odeBlockId>block-mxk8iim1-kfc966qpl</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8fxxd-4fqoscpue</odePageId>
+          <odeBlockId>block-mxk8iim1-kfc966qpl</odeBlockId>
+          <odeIdeviceId>idevice-1797069051576-budcw6dre</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Session 4 · 55 minutes · Teams of 3–4</strong></p>
+<p>Create a three-day itinerary with activities, approximate times and ways to move around. Use sequence connectors and check that the plan is realistic.</p>
+<table border="1" style="width: 99.9791%; height: 131.2px;">
+<tbody>
+<tr style="height: 32.8px;">
+<td style="width: 19.987%; text-align: center; height: 32.8px;"><span style="background-color: #eccafa;"><strong>Day</strong></span></td>
+<td style="width: 19.987%; text-align: center; height: 32.8px;"><span style="background-color: #eccafa;"><strong>Morning</strong></span></td>
+<td style="width: 19.987%; text-align: center; height: 32.8px;"><span style="background-color: #eccafa;"><strong>Afternoon</strong></span></td>
+<td style="width: 19.987%; text-align: center; height: 32.8px;"><span style="background-color: #eccafa;"><strong>Evening</strong></span></td>
+<td style="width: 19.9896%; text-align: center; height: 32.8px;"><span style="background-color: #eccafa;"><strong>Transport</strong></span></td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 19.987%; height: 32.8px;"><span style="background-color: #fbeeb8;"><strong>Day 1</strong></span></td>
+<td style="width: 19.987%; height: 32.8px;"><br /></td>
+<td style="width: 19.987%; height: 32.8px;"><br /></td>
+<td style="width: 19.987%; height: 32.8px;"><br /></td>
+<td style="width: 19.9896%; height: 32.8px;"><br /></td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 19.987%; height: 32.8px;"><span style="background-color: #fbeeb8;"><strong>Day 2</strong></span></td>
+<td style="width: 19.987%; height: 32.8px;"><br /></td>
+<td style="width: 19.987%; height: 32.8px;"><br /></td>
+<td style="width: 19.987%; height: 32.8px;"><br /></td>
+<td style="width: 19.9896%; height: 32.8px;"><br /></td>
+</tr>
+<tr style="height: 32.8px;">
+<td style="width: 19.987%; height: 32.8px;"><span style="background-color: #fbeeb8;"><strong>Day 3</strong></span></td>
+<td style="width: 19.987%; height: 32.8px;"><br /></td>
+<td style="width: 19.987%; height: 32.8px;"><br /></td>
+<td style="width: 19.987%; height: 32.8px;"><br /></td>
+<td style="width: 19.9896%; height: 32.8px;"></td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069051576-budcw6dre","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Session 4 · 55 minutes · Teams of 3–4</strong></p>\n<p>Create a three-day itinerary with activities, approximate times and ways to move around. Use sequence connectors and check that the plan is realistic.</p>\n<table border=\"1\" style=\"width: 99.9791%; height: 131.2px;\">\n<tbody>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 19.987%; text-align: center; height: 32.8px;\"><span style=\"background-color: #eccafa;\"><strong>Day</strong></span></td>\n<td style=\"width: 19.987%; text-align: center; height: 32.8px;\"><span style=\"background-color: #eccafa;\"><strong>Morning</strong></span></td>\n<td style=\"width: 19.987%; text-align: center; height: 32.8px;\"><span style=\"background-color: #eccafa;\"><strong>Afternoon</strong></span></td>\n<td style=\"width: 19.987%; text-align: center; height: 32.8px;\"><span style=\"background-color: #eccafa;\"><strong>Evening</strong></span></td>\n<td style=\"width: 19.9896%; text-align: center; height: 32.8px;\"><span style=\"background-color: #eccafa;\"><strong>Transport</strong></span></td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 19.987%; height: 32.8px;\"><span style=\"background-color: #fbeeb8;\"><strong>Day 1</strong></span></td>\n<td style=\"width: 19.987%; height: 32.8px;\"><br /></td>\n<td style=\"width: 19.987%; height: 32.8px;\"><br /></td>\n<td style=\"width: 19.987%; height: 32.8px;\"><br /></td>\n<td style=\"width: 19.9896%; height: 32.8px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 19.987%; height: 32.8px;\"><span style=\"background-color: #fbeeb8;\"><strong>Day 2</strong></span></td>\n<td style=\"width: 19.987%; height: 32.8px;\"><br /></td>\n<td style=\"width: 19.987%; height: 32.8px;\"><br /></td>\n<td style=\"width: 19.987%; height: 32.8px;\"><br /></td>\n<td style=\"width: 19.9896%; height: 32.8px;\"><br /></td>\n</tr>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 19.987%; height: 32.8px;\"><span style=\"background-color: #fbeeb8;\"><strong>Day 3</strong></span></td>\n<td style=\"width: 19.987%; height: 32.8px;\"><br /></td>\n<td style=\"width: 19.987%; height: 32.8px;\"><br /></td>\n<td style=\"width: 19.987%; height: 32.8px;\"><br /></td>\n<td style=\"width: 19.9896%; height: 32.8px;\"></td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxj8fxxd-4fqoscpue</odePageId>
+      <odeBlockId>block-mxk8kkl9-ij1skwesd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8fxxd-4fqoscpue</odePageId>
+          <odeBlockId>block-mxk8kkl9-ij1skwesd</odeBlockId>
+          <odeIdeviceId>idevice-1797069147453-4f1p6fuy9</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Sequence connectors</strong><br />First · Then · After that · Later · Finally</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069147453-4f1p6fuy9","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Sequence connectors</strong><br />First · Then · After that · Later · Finally</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8gb4b-55bvciroi</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>6. BE A RESPONSIBLE TRAVELLER</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. BE A RESPONSIBLE TRAVELLER</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>6. BE A RESPONSIBLE TRAVELLER</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8gb4b-55bvciroi</odePageId>
+      <odeBlockId>block-mxk8lxeo-wasyv9m78</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8gb4b-55bvciroi</odePageId>
+          <odeBlockId>block-mxk8lxeo-wasyv9m78</odeBlockId>
+          <odeIdeviceId>idevice-1797069210719-0ntkos1b3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Session 5 · 55 minutes · Individual and team work</strong></p>
+<p>Read and discuss responsible tourism advice. Draft ten recommendations using should / shouldn't and rules using must / mustn't. Select the five most useful for your guide.</p>
+<p><span style="color: #34495e;"><strong>Language focus</strong></span><br />should / shouldn't: Advice: “You should use public transport.”<br />must / mustn't: Rules: “Visitors must respect local rules.”<br />Imperatives: “Refill your water bottle.”</p>
+<p></p>
+<p><strong>Write your team's recommendations (one per line).</strong></p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069210719-0ntkos1b3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Session 5 · 55 minutes · Individual and team work</strong></p>\n<p>Read and discuss responsible tourism advice. Draft ten recommendations using should / shouldn't and rules using must / mustn't. Select the five most useful for your guide.</p>\n<p><span style=\"color: #34495e;\"><strong>Language focus</strong></span><br />should / shouldn't: Advice: “You should use public transport.”<br />must / mustn't: Rules: “Visitors must respect local rules.”<br />Imperatives: “Refill your water bottle.”</p>\n<p></p>\n<p><strong>Write your team's recommendations (one per line).</strong></p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8gsrb-0x0ztys82</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>7. BUILD YOUR TRAVELGUIDE</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. BUILD YOUR TRAVELGUIDE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>7. BUILD YOUR TRAVELGUIDE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8gsrb-0x0ztys82</odePageId>
+      <odeBlockId>block-mxk8o8m9-3k66ydq50</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8gsrb-0x0ztys82</odePageId>
+          <odeBlockId>block-mxk8o8m9-3k66ydq50</odeBlockId>
+          <odeIdeviceId>idevice-1797069318560-6h1feglv3</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Session 6 · 55 minutes · Teams of 3–4</strong></p>
+<p>Turn your drafts into a digital or printed guide. Include the title, introduction, map, itinerary, transport, places of interest and sustainability tips.</p>
+<p><span style="color: #34495e;"><strong>Design checklist</strong></span></p>
+<p>Title and short introduction  </p>
+<p>Map or route  </p>
+<p>Three-day itinerary  </p>
+<p>Transport choices and reasons  </p>
+<p>At least five practical sustainability tips  </p>
+<p>Sources and licences for third-party materials  </p>
+<p>Readable layout, headings, contrast and image descriptions<br /></p>
+<p><br /></p>
+<p><span style="color: #34495e;"><strong>Possible tools</strong></span></p>
+<p><br />Canva, Genially, Google Docs or another school-approved editor.</p>
+<p>Use Google Maps or another approved mapping service for routes.</p>
+<p>Choose the tool that best serves your purpose; a printed guide is also valid.</p>
+<p><br /></p>
+<p><strong>Before publishing:</strong> check factual accuracy, source reliability, copyright, privacy and accessibility. Do not upload identifiable photos of classmates without the required permission.<br /><strong>Evidence:</strong> first guide version. Offline alternative: printed template or locally saved presentation.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069318560-6h1feglv3","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Session 6 · 55 minutes · Teams of 3–4</strong></p>\n<p>Turn your drafts into a digital or printed guide. Include the title, introduction, map, itinerary, transport, places of interest and sustainability tips.</p>\n<p><span style=\"color: #34495e;\"><strong>Design checklist</strong></span></p>\n<p>Title and short introduction  </p>\n<p>Map or route  </p>\n<p>Three-day itinerary  </p>\n<p>Transport choices and reasons  </p>\n<p>At least five practical sustainability tips  </p>\n<p>Sources and licences for third-party materials  </p>\n<p>Readable layout, headings, contrast and image descriptions<br /></p>\n<p><br /></p>\n<p><span style=\"color: #34495e;\"><strong>Possible tools</strong></span></p>\n<p><br />Canva, Genially, Google Docs or another school-approved editor.</p>\n<p>Use Google Maps or another approved mapping service for routes.</p>\n<p>Choose the tool that best serves your purpose; a printed guide is also valid.</p>\n<p><br /></p>\n<p><strong>Before publishing:</strong> check factual accuracy, source reliability, copyright, privacy and accessibility. Do not upload identifiable photos of classmates without the required permission.<br /><strong>Evidence:</strong> first guide version. Offline alternative: printed template or locally saved presentation.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8iqf2-786iti20o</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>8. PRESENT YOUR ADVENTURE</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. PRESENT YOUR ADVENTURE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>8. PRESENT YOUR ADVENTURE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>8. PRESENT YOUR ADVENTURE</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8iqf2-786iti20o</odePageId>
+      <odeBlockId>block-mxk8qi04-6m37tp637</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8iqf2-786iti20o</odePageId>
+          <odeBlockId>block-mxk8qi04-6m37tp637</odeBlockId>
+          <odeIdeviceId>idevice-1797069424035-l9vgwa1i6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Session 7 · 55 minutes · Teams and whole class</strong></p>
+<p>Prepare a 3–5-minute presentation. Every member must speak. Explain your destination, itinerary and responsible choices. Listen to questions and answer politely.</p>
+<p><strong>Presentation structure</strong><br />Introduce the city and explain why you chose it.<br />Present the three-day itinerary.<br />Explain transport and sustainability decisions.<br />Share your five best travel tips.<br />Finish with a short message to future travellers.</p>
+<p><strong></strong></p>
+<p><strong>Peer feedback – Two stars and a wish</strong></p>
+<p>⭐ Star 1 – One clear or useful feature</p>
+<p>⭐ Star 2 – One strength in English or design</p>
+<p>🌱 Wish – One specific suggestion <br /></p>
+<p><strong>Evidence:</strong> oral presentation, answers and peer-feedback sheet. Support: keyword cards; do not memorise a full script.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069424035-l9vgwa1i6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Session 7 · 55 minutes · Teams and whole class</strong></p>\n<p>Prepare a 3–5-minute presentation. Every member must speak. Explain your destination, itinerary and responsible choices. Listen to questions and answer politely.</p>\n<p><strong>Presentation structure</strong><br />Introduce the city and explain why you chose it.<br />Present the three-day itinerary.<br />Explain transport and sustainability decisions.<br />Share your five best travel tips.<br />Finish with a short message to future travellers.</p>\n<p><strong></strong></p>\n<p><strong>Peer feedback – Two stars and a wish</strong></p>\n<p>⭐ Star 1 – One clear or useful feature</p>\n<p>⭐ Star 2 – One strength in English or design</p>\n<p>🌱 Wish – One specific suggestion <br /></p>\n<p><strong>Evidence:</strong> oral presentation, answers and peer-feedback sheet. Support: keyword cards; do not memorise a full script.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8j3ep-fmz1gh6mw</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>9. REFLECT AND IMPROVE</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. REFLECT AND IMPROVE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>9. REFLECT AND IMPROVE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>9. REFLECT AND IMPROVE</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8j3ep-fmz1gh6mw</odePageId>
+      <odeBlockId>block-mxk8srp3-tyw4asjxd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8j3ep-fmz1gh6mw</odePageId>
+          <odeBlockId>block-mxk8srp3-tyw4asjxd</odeBlockId>
+          <odeIdeviceId>idevice-1797069529910-e790bo6cr</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Session 8 · 55 minutes · Individual and team work</strong></p>
+<p><strong>Use the rubric to review your guide. Improve it using peer comments and complete the reflection.</strong></p>
+<p>What went well?</p>
+<p>What was difficult?</p>
+<p>What will I improve next time?</p>
+<p>How did I contribute to my team? </p>
+<p><br /><span style="color: #34495e;"><strong>Final submission checklist</strong></span><br /></p>
+<p>Our final guide is complete.  </p>
+<p>Every member contributed to the presentation.  </p>
+<p>We checked sources, licences and privacy.  </p>
+<p>We used feedback to improve our work.  </p>
+<p>We completed individual reflection.</p>
+<p><br /><strong>Evidence: </strong>final guide, rubric and individual reflection.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069529910-e790bo6cr","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Session 8 · 55 minutes · Individual and team work</strong></p>\n<p><strong>Use the rubric to review your guide. Improve it using peer comments and complete the reflection.</strong></p>\n<p>What went well?</p>\n<p>What was difficult?</p>\n<p>What will I improve next time?</p>\n<p>How did I contribute to my team? </p>\n<p><br /><span style=\"color: #34495e;\"><strong>Final submission checklist</strong></span><br /></p>\n<p>Our final guide is complete.  </p>\n<p>Every member contributed to the presentation.  </p>\n<p>We checked sources, licences and privacy.  </p>\n<p>We used feedback to improve our work.  </p>\n<p>We completed individual reflection.</p>\n<p><br /><strong>Evidence: </strong>final guide, rubric and individual reflection.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8jcz0-oamv8j04k</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>10. DIGITAL CITIZENSHIP</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. DIGITAL CITIZENSHIP</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>10. DIGITAL CITIZENSHIP</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8jcz0-oamv8j04k</odePageId>
+      <odeBlockId>block-mxk8uinb-xf7ui9v4x</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8jcz0-oamv8j04k</odePageId>
+          <odeBlockId>block-mxk8uinb-xf7ui9v4x</odeBlockId>
+          <odeIdeviceId>idevice-1797069611494-dfiryj6tf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Use technology to learn, create and collaborate safely. The infographic below is included once (the duplicate upload has not been repeated).</strong></p>
+<p> <br /><strong>Eight habits</strong><br />Keep personal information private.<br />Use strong, unique passwords and keep them private.<br />Think before you share; ask permission before posting other people's photos.<br />Respect others and use kind language online.<br />Check reliable sources and use resources with correct licences.<br />Protect your digital identity and think about your digital footprint.<br />Ask a trusted adult for help if something feels wrong.<br />Use technology to learn, create and collaborate safely.<br /></p>
+<p></p>
+<p><span style="background-color: #fbeeb8; color: #34495e;"><strong>Think – pair – share</strong></span></p>
+<p>Which two habits are most important when creating your travel guide? Why?</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069611494-dfiryj6tf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Use technology to learn, create and collaborate safely. The infographic below is included once (the duplicate upload has not been repeated).</strong></p>\n<p> <br /><strong>Eight habits</strong><br />Keep personal information private.<br />Use strong, unique passwords and keep them private.<br />Think before you share; ask permission before posting other people's photos.<br />Respect others and use kind language online.<br />Check reliable sources and use resources with correct licences.<br />Protect your digital identity and think about your digital footprint.<br />Ask a trusted adult for help if something feels wrong.<br />Use technology to learn, create and collaborate safely.<br /></p>\n<p></p>\n<p><span style=\"background-color: #fbeeb8; color: #34495e;\"><strong>Think – pair – share</strong></span></p>\n<p>Which two habits are most important when creating your travel guide? Why?</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8jyd8-hqaevdcwv</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>11. DIGITAL TOOLBOX</pageName>
+  <odeNavStructureOrder>12</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>11. DIGITAL TOOLBOX</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>11. DIGITAL TOOLBOX</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8jyd8-hqaevdcwv</odePageId>
+      <odeBlockId>block-mxk8w0xw-n8nlvu2xd</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8jyd8-hqaevdcwv</odePageId>
+          <odeBlockId>block-mxk8w0xw-n8nlvu2xd</odeBlockId>
+          <odeIdeviceId>idevice-1797069681859-vk7peda04</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>These are the collections described in the submitted task. The Padlet and Canva board were named in the document, but their public URLs were not included in the uploaded PDF; add the live links before publishing.</p>
+<p><strong>For students · Padlet collection</strong><br /><em><strong>Travel Smart, Travel Green! – Digital Resources for Sustainable Tourism.</strong></em></p>
+<table border="1" style="width: 99.9791%; border-color: #236FA1;">
+<tbody>
+<tr>
+<td style="width: 49.9687%; text-align: center;"><span style="background-color: #fbeeb8;"><strong>CATEGORY</strong></span></td>
+<td style="width: 49.9687%; text-align: center;"><span style="background-color: #fbeeb8;"><strong>RESOURCES AND PURPOSE</strong></span></td>
+</tr>
+<tr>
+<td style="width: 49.9687%;"><strong>Destinations and tourist attractions</strong></td>
+<td style="width: 49.9687%;">Visit Europe – research European destinations and places of interest.</td>
+</tr>
+<tr>
+<td style="width: 49.9687%;"><strong>Transport and routes</strong></td>
+<td style="width: 49.9687%;"> <br />Google Maps – locate places and plan routes; check school account and privacy rules.</td>
+</tr>
+<tr>
+<td style="width: 49.9687%;"><strong>Sustainable tourism</strong></td>
+<td style="width: 49.9687%;">European Environment Agency and UN Tourism – explore sustainability and responsible tourism.</td>
+</tr>
+<tr>
+<td style="width: 49.9687%;"><strong>English vocabulary and grammar</strong></td>
+<td style="width: 49.9687%;">BBC Learning English, British Council Teens, WordReference, YouGlish, Write &amp; Improve.</td>
+</tr>
+<tr>
+<td style="width: 49.9687%;"><strong>Creating our travel guide</strong></td>
+<td style="width: 49.9687%;">Canva and Genially.</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069681859-vk7peda04","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>These are the collections described in the submitted task. The Padlet and Canva board were named in the document, but their public URLs were not included in the uploaded PDF; add the live links before publishing.</p>\n<p><strong>For students · Padlet collection</strong><br /><em><strong>Travel Smart, Travel Green! – Digital Resources for Sustainable Tourism.</strong></em></p>\n<table border=\"1\" style=\"width: 99.9791%; border-color: #236FA1;\">\n<tbody>\n<tr>\n<td style=\"width: 49.9687%; text-align: center;\"><span style=\"background-color: #fbeeb8;\"><strong>CATEGORY</strong></span></td>\n<td style=\"width: 49.9687%; text-align: center;\"><span style=\"background-color: #fbeeb8;\"><strong>RESOURCES AND PURPOSE</strong></span></td>\n</tr>\n<tr>\n<td style=\"width: 49.9687%;\"><strong>Destinations and tourist attractions</strong></td>\n<td style=\"width: 49.9687%;\">Visit Europe – research European destinations and places of interest.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9687%;\"><strong>Transport and routes</strong></td>\n<td style=\"width: 49.9687%;\"> <br />Google Maps – locate places and plan routes; check school account and privacy rules.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9687%;\"><strong>Sustainable tourism</strong></td>\n<td style=\"width: 49.9687%;\">European Environment Agency and UN Tourism – explore sustainability and responsible tourism.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9687%;\"><strong>English vocabulary and grammar</strong></td>\n<td style=\"width: 49.9687%;\">BBC Learning English, British Council Teens, WordReference, YouGlish, Write &amp; Improve.</td>\n</tr>\n<tr>\n<td style=\"width: 49.9687%;\"><strong>Creating our travel guide</strong></td>\n<td style=\"width: 49.9687%;\">Canva and Genially.</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxj8jyd8-hqaevdcwv</odePageId>
+      <odeBlockId>block-mxk90oar-ef5r6sd4w</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8jyd8-hqaevdcwv</odePageId>
+          <odeBlockId>block-mxk90oar-ef5r6sd4w</odeBlockId>
+          <odeIdeviceId>idevice-1797069898754-31y4z98lz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #34495e;"><strong>For teachers · My Digital Toolbox</strong></span><br />Canva, Genially, Kahoot, Wordwall, Quizlet, Liveworksheets, Educaplay, Google Classroom, Google Forms, Padlet, Mentimeter and BBC Learning English.</p>
+<p>Organise these tools in five groups: creation of materials; English language learning; gamification; assessment; classroom management. Check the centre's approved tools, age requirements, privacy and accessibility before use.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069898754-31y4z98lz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #34495e;\"><strong>For teachers · My Digital Toolbox</strong></span><br />Canva, Genially, Kahoot, Wordwall, Quizlet, Liveworksheets, Educaplay, Google Classroom, Google Forms, Padlet, Mentimeter and BBC Learning English.</p>\n<p>Organise these tools in five groups: creation of materials; English language learning; gamification; assessment; classroom management. Check the centre's approved tools, age requirements, privacy and accessibility before use.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8kac6-kq4fhxvpn</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>12. DISCOVER, SHARE AND CHANGE</pageName>
+  <odeNavStructureOrder>13</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>12. DISCOVER, SHARE AND CHANGE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>12. DISCOVER, SHARE AND CHANGE</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8kac6-kq4fhxvpn</odePageId>
+      <odeBlockId>block-mxk91een-jgt5i3edz</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8kac6-kq4fhxvpn</odePageId>
+          <odeBlockId>block-mxk91een-jgt5i3edz</odeBlockId>
+          <odeIdeviceId>idevice-1797069932591-pmkhezzve</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>This is a <strong>separate complementary learning situation</strong> supplied with the course materials, not a replacement for the main Travel Smart challenge. It transfers the same skills—English communication, collaboration, research and digital citizenship—to a local or global sustainability issue.</p>
+<p><em><strong>Driving question: “How can we make our town or our world a better place?”</strong></em><br />In teams, research a sustainability-related topic and create one digital product in English for an authentic or classroom audience.</p>
+<p><strong>Choose a product</strong><br />Digital guide or brochure<br />Short video<br />Podcast or audio guide<br />Infographic or poster<br />Interactive map<br />Digital presentation</p>
+<p><br /></p>
+<p><br /><strong>Project sequence (8–10 sessions)</strong></p>
+<table border="1" style="width: 99.9791%; background-color: #fbeeb8; border-color: #236fa1; border-style: solid;">
+<tbody>
+<tr>
+<td style="width: 29.6418%; text-align: center;"><strong>PHASE</strong></td>
+<td style="width: 36.9423%; text-align: center;"><strong>LEARNING ACTIVITY</strong></td>
+<td style="width: 33.292%; text-align: center;"><strong>EVIDENCE</strong></td>
+</tr>
+<tr>
+<td style="width: 29.6418%; border-style: dashed;"><em><strong>1. Let's get started</strong></em></td>
+<td style="width: 36.9423%;">Think–pair–share; vocabulary brainstorm; diagnostic questions.</td>
+<td style="width: 33.292%;">Initial ideas and glossary.</td>
+</tr>
+<tr>
+<td style="width: 29.6418%; border-style: dashed;"><em><strong>2. Explore and discover</strong></em></td>
+<td style="width: 36.9423%;">Reading, listening/video and guided web research; check reliability.</td>
+<td style="width: 33.292%;">Comprehension answers, summary and source log</td>
+</tr>
+<tr>
+<td style="width: 29.6418%; border-style: dashed;"><em><strong>3. Let's plan</strong></em></td>
+<td style="width: 36.9423%;">Assign team roles; create mind map, timeline and planning canvas.</td>
+<td style="width: 33.292%;">Plan and roles</td>
+</tr>
+<tr>
+<td style="width: 29.6418%; border-style: dashed;"><em><strong>4. English in action</strong></em></td>
+<td style="width: 36.9423%;">Use vocabulary and functional language to describe, compare, advise and present</td>
+<td style="width: 33.292%;">Draft text or script.</td>
+</tr>
+<tr>
+<td style="width: 29.6418%; border-style: dashed;"><em><strong>5. Create something amazing</strong></em></td>
+<td style="width: 36.9423%;">Create a digital product in the selected format.</td>
+<td style="width: 33.292%;">First version.</td>
+</tr>
+<tr>
+<td style="width: 29.6418%; border-style: dashed;"><em><strong>6. Collaborate and share</strong></em></td>
+<td style="width: 36.9423%;">Peer review: Two stars and a wish; accessibility and publication check.</td>
+<td style="width: 33.292%;">Feedback and revised product.</td>
+</tr>
+<tr>
+<td style="width: 29.6418%; border-style: dashed;"><em><strong>7–8. Assessment and reflection</strong></em></td>
+<td style="width: 36.9423%;">Present/share, assess and reflect; optional extension to sessions 9–10.</td>
+<td style="width: 33.292%;">Final product, rubric and reflection.</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797069932591-pmkhezzve","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>This is a <strong>separate complementary learning situation</strong> supplied with the course materials, not a replacement for the main Travel Smart challenge. It transfers the same skills—English communication, collaboration, research and digital citizenship—to a local or global sustainability issue.</p>\n<p><em><strong>Driving question: “How can we make our town or our world a better place?”</strong></em><br />In teams, research a sustainability-related topic and create one digital product in English for an authentic or classroom audience.</p>\n<p><strong>Choose a product</strong><br />Digital guide or brochure<br />Short video<br />Podcast or audio guide<br />Infographic or poster<br />Interactive map<br />Digital presentation</p>\n<p><br /></p>\n<p><br /><strong>Project sequence (8–10 sessions)</strong></p>\n<table border=\"1\" style=\"width: 99.9791%; background-color: #fbeeb8; border-color: #236fa1; border-style: solid;\">\n<tbody>\n<tr>\n<td style=\"width: 29.6418%; text-align: center;\"><strong>PHASE</strong></td>\n<td style=\"width: 36.9423%; text-align: center;\"><strong>LEARNING ACTIVITY</strong></td>\n<td style=\"width: 33.292%; text-align: center;\"><strong>EVIDENCE</strong></td>\n</tr>\n<tr>\n<td style=\"width: 29.6418%; border-style: dashed;\"><em><strong>1. Let's get started</strong></em></td>\n<td style=\"width: 36.9423%;\">Think–pair–share; vocabulary brainstorm; diagnostic questions.</td>\n<td style=\"width: 33.292%;\">Initial ideas and glossary.</td>\n</tr>\n<tr>\n<td style=\"width: 29.6418%; border-style: dashed;\"><em><strong>2. Explore and discover</strong></em></td>\n<td style=\"width: 36.9423%;\">Reading, listening/video and guided web research; check reliability.</td>\n<td style=\"width: 33.292%;\">Comprehension answers, summary and source log</td>\n</tr>\n<tr>\n<td style=\"width: 29.6418%; border-style: dashed;\"><em><strong>3. Let's plan</strong></em></td>\n<td style=\"width: 36.9423%;\">Assign team roles; create mind map, timeline and planning canvas.</td>\n<td style=\"width: 33.292%;\">Plan and roles</td>\n</tr>\n<tr>\n<td style=\"width: 29.6418%; border-style: dashed;\"><em><strong>4. English in action</strong></em></td>\n<td style=\"width: 36.9423%;\">Use vocabulary and functional language to describe, compare, advise and present</td>\n<td style=\"width: 33.292%;\">Draft text or script.</td>\n</tr>\n<tr>\n<td style=\"width: 29.6418%; border-style: dashed;\"><em><strong>5. Create something amazing</strong></em></td>\n<td style=\"width: 36.9423%;\">Create a digital product in the selected format.</td>\n<td style=\"width: 33.292%;\">First version.</td>\n</tr>\n<tr>\n<td style=\"width: 29.6418%; border-style: dashed;\"><em><strong>6. Collaborate and share</strong></em></td>\n<td style=\"width: 36.9423%;\">Peer review: Two stars and a wish; accessibility and publication check.</td>\n<td style=\"width: 33.292%;\">Feedback and revised product.</td>\n</tr>\n<tr>\n<td style=\"width: 29.6418%; border-style: dashed;\"><em><strong>7–8. Assessment and reflection</strong></em></td>\n<td style=\"width: 36.9423%;\">Present/share, assess and reflect; optional extension to sessions 9–10.</td>\n<td style=\"width: 33.292%;\">Final product, rubric and reflection.</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxj8kac6-kq4fhxvpn</odePageId>
+      <odeBlockId>block-mxk98oca-ndpn4liww</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8kac6-kq4fhxvpn</odePageId>
+          <odeBlockId>block-mxk98oca-ndpn4liww</odeBlockId>
+          <odeIdeviceId>idevice-1797070272058-v0317eyee</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #34495e;"><strong>Team mind map</strong></span><br />Our sustainable place / idea<br />Environment: transport, energy, waste, water, green spaces<br />People: accessibility, inclusion, community, safety<br />Culture: heritage, traditions, local businesses<br />Digital product: audience, format and key message<br />Recommendations: actions, solutions and call to action</p>
+<p><br /><span style="color: #34495e;"><strong>Reflection on teaching practice</strong></span><br />After implementation, consider whether digital tools supported the learning goals, collaboration was equitable, DUA scaffolds were sufficient, students created and shared responsibly, and assessment evidence showed progress. Record at least one improvement for the next implementation.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797070272058-v0317eyee","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #34495e;\"><strong>Team mind map</strong></span><br />Our sustainable place / idea<br />Environment: transport, energy, waste, water, green spaces<br />People: accessibility, inclusion, community, safety<br />Culture: heritage, traditions, local businesses<br />Digital product: audience, format and key message<br />Recommendations: actions, solutions and call to action</p>\n<p><br /><span style=\"color: #34495e;\"><strong>Reflection on teaching practice</strong></span><br />After implementation, consider whether digital tools supported the learning goals, collaboration was equitable, DUA scaffolds were sufficient, students created and shared responsibly, and assessment evidence showed progress. Record at least one improvement for the next implementation.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8kjdv-3yj8a0b4h</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>13. ASSESSMENT</pageName>
+  <odeNavStructureOrder>14</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>13. ASSESSMENT</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>13. ASSESSMENT</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8kjdv-3yj8a0b4h</odePageId>
+      <odeBlockId>block-mxk9ajpl-1debcyyx2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8kjdv-3yj8a0b4h</odePageId>
+          <odeBlockId>block-mxk9ajpl-1debcyyx2</odeBlockId>
+          <odeIdeviceId>idevice-1797070359369-wcui3w4ot</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-size: 24pt; color: #34495e;"><strong>Assessment and feedback</strong></span></p>
+<p><br /><strong>The main Travel Smart guide is assessed using the weighting in the submitted learning situation. Levels: 4 (very good), 3 (adequate), 2 (developing), 1 (initial).</strong></p>
+<p></p>
+<table border="1" style="width: 99.9791%; height: 508.8px; background-color: #c2e0f4;">
+<tbody>
+<tr style="height: 32.8px;">
+<td style="width: 16.6554%; height: 32.8px;"><span style="background-color: #c2e0f4;"><strong>Criterion</strong></span></td>
+<td style="width: 16.6554%; height: 32.8px;"><span style="background-color: #c2e0f4;"><strong>Weight</strong></span></td>
+<td style="width: 16.6554%; height: 32.8px;"><span style="background-color: #c2e0f4;"><strong>Level 1</strong></span></td>
+<td style="width: 16.6554%; height: 32.8px;"><span style="background-color: #c2e0f4;"><strong>Level 2</strong></span></td>
+<td style="width: 16.6554%; height: 32.8px;"><span style="background-color: #c2e0f4;"><strong>Level 3</strong></span></td>
+<td style="width: 16.6606%; height: 32.8px;"><span style="background-color: #c2e0f4;"><strong>Level 4</strong></span></td>
+</tr>
+<tr style="height: 104.8px;">
+<td style="width: 16.6554%; height: 104.8px;"><strong>Use of English</strong></td>
+<td style="width: 16.6554%; height: 104.8px;">30%</td>
+<td style="width: 16.6554%; height: 104.8px;">Clear and varied; minor errors do not affect understanding.</td>
+<td style="width: 16.6554%; height: 104.8px;">Understandable language and suitable vocabulary.</td>
+<td style="width: 16.6554%; height: 104.8px;">Frequent errors sometimes affect understanding.</td>
+<td style="width: 16.6606%; height: 104.8px;">Very limited language makes understanding difficult.</td>
+</tr>
+<tr style="height: 104.8px;">
+<td style="width: 16.6554%; height: 104.8px;"><strong>Content and organisation</strong></td>
+<td style="width: 16.6554%; height: 104.8px;">25%</td>
+<td style="width: 16.6554%; height: 104.8px;">All sections complete, clear and useful.</td>
+<td style="width: 16.6554%; height: 104.8px;">Main sections complete and clear.</td>
+<td style="width: 16.6554%; height: 104.8px;"><br />Some sections missing or unevenly organised.</td>
+<td style="width: 16.6606%; height: 104.8px;">Little information or difficult to follow.</td>
+</tr>
+<tr style="height: 80.8px;">
+<td style="width: 16.6554%; height: 80.8px;"><strong>Sustainability</strong></td>
+<td style="width: 16.6554%; height: 80.8px;">20%</td>
+<td style="width: 16.6554%; height: 80.8px;">Specific, relevant and justified advice.</td>
+<td style="width: 16.6554%; height: 80.8px;">Appropriate and applicable advice.</td>
+<td style="width: 16.6554%; height: 80.8px;">General or weakly explained advice.</td>
+<td style="width: 16.6606%; height: 80.8px;">Few tips or weak connection to sustainability.</td>
+</tr>
+<tr style="height: 80.8px;">
+<td style="width: 16.6554%; height: 80.8px;"><strong>Oral presentation</strong></td>
+<td style="width: 16.6554%; height: 80.8px;">15%</td>
+<td style="width: 16.6554%; height: 80.8px;">Clear, balanced participation; answers questions.</td>
+<td style="width: 16.6554%; height: 80.8px;">Understandable; team participates.</td>
+<td style="width: 16.6554%; height: 80.8px;">Unequal participation or reads heavily.</td>
+<td style="width: 16.6606%; height: 80.8px;">Incomplete or difficult to follow.</td>
+</tr>
+<tr style="height: 104.8px;">
+<td style="width: 16.6554%; height: 104.8px;"><strong>Design, sources and cooperation</strong></td>
+<td style="width: 16.6554%; height: 104.8px;">10%</td>
+<td style="width: 16.6554%; height: 104.8px;">Accessible design, sources credited, visible collaboration.</td>
+<td style="width: 16.6554%; height: 104.8px;">Legible design, main sources named, collaboration.</td>
+<td style="width: 16.6554%; height: 104.8px;">Readability, attribution or task-sharing issues.</td>
+<td style="width: 16.6606%; height: 104.8px;">Unusable design or uncredited sources</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797070359369-wcui3w4ot","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-size: 24pt; color: #34495e;\"><strong>Assessment and feedback</strong></span></p>\n<p><br /><strong>The main Travel Smart guide is assessed using the weighting in the submitted learning situation. Levels: 4 (very good), 3 (adequate), 2 (developing), 1 (initial).</strong></p>\n<p></p>\n<table border=\"1\" style=\"width: 99.9791%; height: 508.8px; background-color: #c2e0f4;\">\n<tbody>\n<tr style=\"height: 32.8px;\">\n<td style=\"width: 16.6554%; height: 32.8px;\"><span style=\"background-color: #c2e0f4;\"><strong>Criterion</strong></span></td>\n<td style=\"width: 16.6554%; height: 32.8px;\"><span style=\"background-color: #c2e0f4;\"><strong>Weight</strong></span></td>\n<td style=\"width: 16.6554%; height: 32.8px;\"><span style=\"background-color: #c2e0f4;\"><strong>Level 1</strong></span></td>\n<td style=\"width: 16.6554%; height: 32.8px;\"><span style=\"background-color: #c2e0f4;\"><strong>Level 2</strong></span></td>\n<td style=\"width: 16.6554%; height: 32.8px;\"><span style=\"background-color: #c2e0f4;\"><strong>Level 3</strong></span></td>\n<td style=\"width: 16.6606%; height: 32.8px;\"><span style=\"background-color: #c2e0f4;\"><strong>Level 4</strong></span></td>\n</tr>\n<tr style=\"height: 104.8px;\">\n<td style=\"width: 16.6554%; height: 104.8px;\"><strong>Use of English</strong></td>\n<td style=\"width: 16.6554%; height: 104.8px;\">30%</td>\n<td style=\"width: 16.6554%; height: 104.8px;\">Clear and varied; minor errors do not affect understanding.</td>\n<td style=\"width: 16.6554%; height: 104.8px;\">Understandable language and suitable vocabulary.</td>\n<td style=\"width: 16.6554%; height: 104.8px;\">Frequent errors sometimes affect understanding.</td>\n<td style=\"width: 16.6606%; height: 104.8px;\">Very limited language makes understanding difficult.</td>\n</tr>\n<tr style=\"height: 104.8px;\">\n<td style=\"width: 16.6554%; height: 104.8px;\"><strong>Content and organisation</strong></td>\n<td style=\"width: 16.6554%; height: 104.8px;\">25%</td>\n<td style=\"width: 16.6554%; height: 104.8px;\">All sections complete, clear and useful.</td>\n<td style=\"width: 16.6554%; height: 104.8px;\">Main sections complete and clear.</td>\n<td style=\"width: 16.6554%; height: 104.8px;\"><br />Some sections missing or unevenly organised.</td>\n<td style=\"width: 16.6606%; height: 104.8px;\">Little information or difficult to follow.</td>\n</tr>\n<tr style=\"height: 80.8px;\">\n<td style=\"width: 16.6554%; height: 80.8px;\"><strong>Sustainability</strong></td>\n<td style=\"width: 16.6554%; height: 80.8px;\">20%</td>\n<td style=\"width: 16.6554%; height: 80.8px;\">Specific, relevant and justified advice.</td>\n<td style=\"width: 16.6554%; height: 80.8px;\">Appropriate and applicable advice.</td>\n<td style=\"width: 16.6554%; height: 80.8px;\">General or weakly explained advice.</td>\n<td style=\"width: 16.6606%; height: 80.8px;\">Few tips or weak connection to sustainability.</td>\n</tr>\n<tr style=\"height: 80.8px;\">\n<td style=\"width: 16.6554%; height: 80.8px;\"><strong>Oral presentation</strong></td>\n<td style=\"width: 16.6554%; height: 80.8px;\">15%</td>\n<td style=\"width: 16.6554%; height: 80.8px;\">Clear, balanced participation; answers questions.</td>\n<td style=\"width: 16.6554%; height: 80.8px;\">Understandable; team participates.</td>\n<td style=\"width: 16.6554%; height: 80.8px;\">Unequal participation or reads heavily.</td>\n<td style=\"width: 16.6606%; height: 80.8px;\">Incomplete or difficult to follow.</td>\n</tr>\n<tr style=\"height: 104.8px;\">\n<td style=\"width: 16.6554%; height: 104.8px;\"><strong>Design, sources and cooperation</strong></td>\n<td style=\"width: 16.6554%; height: 104.8px;\">10%</td>\n<td style=\"width: 16.6554%; height: 104.8px;\">Accessible design, sources credited, visible collaboration.</td>\n<td style=\"width: 16.6554%; height: 104.8px;\">Legible design, main sources named, collaboration.</td>\n<td style=\"width: 16.6554%; height: 104.8px;\">Readability, attribution or task-sharing issues.</td>\n<td style=\"width: 16.6606%; height: 104.8px;\">Unusable design or uncredited sources</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxj8kjdv-3yj8a0b4h</odePageId>
+      <odeBlockId>block-mxk9ih3q-o45911e83</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8kjdv-3yj8a0b4h</odePageId>
+          <odeBlockId>block-mxk9ih3q-o45911e83</odeBlockId>
+          <odeIdeviceId>idevice-1797070729237-i9nwray31</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Teacher observation checklist</strong><br /></p>
+<p>Participates and communicates constructively.  </p>
+<p>Uses English appropriately during tasks.  </p>
+<p>Contributes to shared planning and product.  </p>
+<p>Uses digital tools appropriately.  </p>
+<p>Checks sources and respects copyright.  </p>
+<p>Responds to feedback and improves the product.</p>
+<p></p>
+<p><br /><strong>Self-assessment</strong></p>
+<p><br />I contributed to my team.  </p>
+<p>I used English to communicate.  </p>
+<p>I helped research and check information.  </p>
+<p>I created or edited digital content.</p>
+<p>I credited sources and respected privacy.</p>
+<p>I gave and received constructive feedback.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797070729237-i9nwray31","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Teacher observation checklist</strong><br /></p>\n<p>Participates and communicates constructively.  </p>\n<p>Uses English appropriately during tasks.  </p>\n<p>Contributes to shared planning and product.  </p>\n<p>Uses digital tools appropriately.  </p>\n<p>Checks sources and respects copyright.  </p>\n<p>Responds to feedback and improves the product.</p>\n<p></p>\n<p><br /><strong>Self-assessment</strong></p>\n<p><br />I contributed to my team.  </p>\n<p>I used English to communicate.  </p>\n<p>I helped research and check information.  </p>\n<p>I created or edited digital content.</p>\n<p>I credited sources and respected privacy.</p>\n<p>I gave and received constructive feedback.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8kyhu-ek2pqkost</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>14. GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>15</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>14. GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>14. GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8kyhu-ek2pqkost</odePageId>
+      <odeBlockId>block-mxk9lqsm-1jcseexnn</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8kyhu-ek2pqkost</odePageId>
+          <odeBlockId>block-mxk9lqsm-1jcseexnn</odeBlockId>
+          <odeIdeviceId>idevice-1797070881765-91tnk6z6m</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #34495e;"><strong>Identificación</strong></span><br /><br />Título: Travel Smart, Travel Green! Plan a sustainable city break.<br />Etapa / curso: 3.º de Educación Secundaria Obligatoria.<br />Materia: Primera Lengua Extranjera: Inglés. Posible colaboración con Geografía e Historia, Biología y Geología y Educación Plástica, Visual y Audiovisual.<br />Duración: 8 sesiones de 55 minutos; aproximadamente cuatro semanas según el horario.<br />Producto: Guía digital o impresa en inglés para un viaje sostenible de tres días a una ciudad europea y presentación oral de 3–5 minutos.<br />Agrupamientos: Individual, parejas y equipos heterogéneos de 3–4 estudiantes.<br />Metodología: Aprendizaje basado en proyectos, enfoque comunicativo, aprendizaje cooperativo y evaluación formativa.</p>
+<p><br /><span style="color: #34495e;"><strong>Objetivos de aprendizaje</strong></span><br />Understand main ideas and relevant details in short texts and audiovisual materials about destinations, travel and sustainability.<br />Use travel and environment vocabulary to describe places, transport, activities and responsible habits.<br />Talk about plans, express preferences, compare options and negotiate decisions politely.<br />Write a clear three-day itinerary and practical recommendations using suitable connectors and language forms.<br />Create a multimodal travel guide, selecting and acknowledging digital resources responsibly.<br />Present the guide orally and respond to questions from classmates.<br />Reflect on individual contributions, teamwork and progress in English.</p>
+<p><br /><span style="color: #34495e;"><strong>Saberes y contenidos</strong></span><br /><strong>Léxico:</strong> transport, accommodation, landmarks, directions, activities, local culture, waste, recycling, carbon footprint, sustainable tourism. <strong>Funciones</strong>: describing a destination, giving directions, making suggestions, expressing preferences and opinions, agreeing/disagreeing and giving advice<strong>. Gramática:</strong> be going to, present continuous for plans, should/shouldn't, must/mustn't, comparatives/superlatives, imperatives and sequence connectors.<strong> Destrezas:</strong> reading, listening, spoken interaction, spoken production, writing and mediation.</p>
+<p><em>La codificación final de competencias específicas, criterios oficiales y saberes básicos debe contrastarse con el currículo vigente de Andalucía y la programación didáctica del centro. Los códigos de la tabla siguiente se reproducen tal como aparecen en la tarea 6.1 aportada; no se han sustituido por otros.</em></p>
+<p><br /><strong>Relación de tareas y criterios de evaluación (Tarea 6.1)</strong></p>
+<table border="1" style="width: 99.9791%;">
+<tbody>
+<tr>
+<td style="width: 25.047%; text-align: center;"><strong>TAREA</strong></td>
+<td style="width: 25.047%; text-align: center;"><strong>CRITERIOS INDICADOS EN EL DOCUMENTO</strong></td>
+<td style="width: 25.047%; text-align: center;"><strong>AGRUPAMIENTO/TIEMPO</strong></td>
+<td style="width: 25.047%; text-align: center;"><strong>HERRAMIENTAS SUGERIDAS</strong></td>
+</tr>
+<tr>
+<td style="width: 25.047%;"><em><strong>1. Welcome, travellers! Activación y vocabulario.</strong></em></td>
+<td style="width: 25.047%;">1.1.a. Comprensión del sentido global de textos orales, escritos y multimodales breves y sencillos.</td>
+<td style="width: 25.047%;">Individual y parejas · 55 min.</td>
+<td style="width: 25.047%;">eXeLearning; Wordwall; presentación visual de imágenes.</td>
+</tr>
+<tr>
+<td style="width: 25.047%;"><em><strong>2. Choose your destination. Lectura, contraste y comparación de ciudades.</strong></em></td>
+<td style="width: 25.047%;">1.1.a. y 1.2.a. Comprensión de textos y selección de estrategias para identificar información relevante.</td>
+<td style="width: 25.047%;">Individual y parejas · 55 min.</td>
+<td style="width: 25.047%;">Google Maps; webs oficiales de turismo y transporte; Google Docs.</td>
+</tr>
+<tr>
+<td style="width: 25.047%;"><em><strong>3. Let's make a plan. Negociación de decisiones.</strong></em></td>
+<td style="width: 25.047%;">3.1.a. y 3.2.a. Participación en interacciones orales y estrategias para iniciar y mantener conversaciones sencillas.</td>
+<td style="width: 25.047%;">Equipos heterogéneos de 3–4 · 55 min.</td>
+<td style="width: 25.047%;">Google Docs; diccionarios digitales y glosarios.</td>
+</tr>
+<tr>
+<td style="width: 25.047%;"><em><strong>4. Three days in one city. Elaboración del itinerario.</strong></em></td>
+<td style="width: 25.047%;">2.2.a. Producción de textos escritos breves y sencillos, planificados y adecuados a la finalidad comunicativa.</td>
+<td style="width: 25.047%;">Equipos heterogéneos de 3–4 · 55 min.</td>
+<td style="width: 25.047%;">Google Docs; Google Maps.</td>
+</tr>
+<tr>
+<td style="width: 25.047%;"><em><strong>5. Be a responsible traveller. Decálogo de turismo responsable.</strong></em></td>
+<td style="width: 25.047%;">1.1.a. y 2.2.a. Comprensión de textos cotidianos y producción de recomendaciones escritas sencillas.</td>
+<td style="width: 25.047%;">Individual y equipos de 3–4 · 55 min.</td>
+<td style="width: 25.047%;">eXeLearning; Wordwall; Google Docs.</td>
+</tr>
+<tr>
+<td style="width: 25.047%;"><em><strong>6. Build your travel guide. Creación de la guía.</strong></em></td>
+<td style="width: 25.047%;">2.2.a. y 4.1.a. Producción de textos escritos y mediación mediante selección, reformulación y transmisión de información relevante.</td>
+<td style="width: 25.047%;">Equipos heterogéneos de 3–4 · 55 min.</td>
+<td style="width: 25.047%;">Canva o Genially; Google Maps; bancos de imágenes libres de derechos.</td>
+</tr>
+<tr>
+<td style="width: 25.047%;"><em><strong>7. Present your adventure. Presentación oral y coevaluación.</strong></em></td>
+<td style="width: 25.047%;">2.1.a. y 3.1.a. Producción oral e interacción en conversaciones sencillas, respetando normas de cortesía.</td>
+<td style="width: 25.047%;">Equipos de 3–4 y grupo-clase · 55 min.</td>
+<td style="width: 25.047%;">Canva, Genially o Google Slides; proyector y pizarra digital.</td>
+</tr>
+<tr>
+<td style="width: 25.047%;"><em><strong>8. Reflect, improve and celebrate. Revisión y reflexión.</strong></em></td>
+<td style="width: 25.047%;">5.3.a. Identificación de progresos y dificultades en el proceso de aprendizaje de la lengua extranjera.</td>
+<td style="width: 25.047%;">Individual y equipos de 3–4 · 55 min.</td>
+<td style="width: 25.047%;">Google Forms; Google Docs; rúbrica digital o impresa.</td>
+</tr>
+</tbody>
+</table>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797070881765-91tnk6z6m","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #34495e;\"><strong>Identificación</strong></span><br /><br />Título: Travel Smart, Travel Green! Plan a sustainable city break.<br />Etapa / curso: 3.º de Educación Secundaria Obligatoria.<br />Materia: Primera Lengua Extranjera: Inglés. Posible colaboración con Geografía e Historia, Biología y Geología y Educación Plástica, Visual y Audiovisual.<br />Duración: 8 sesiones de 55 minutos; aproximadamente cuatro semanas según el horario.<br />Producto: Guía digital o impresa en inglés para un viaje sostenible de tres días a una ciudad europea y presentación oral de 3–5 minutos.<br />Agrupamientos: Individual, parejas y equipos heterogéneos de 3–4 estudiantes.<br />Metodología: Aprendizaje basado en proyectos, enfoque comunicativo, aprendizaje cooperativo y evaluación formativa.</p>\n<p><br /><span style=\"color: #34495e;\"><strong>Objetivos de aprendizaje</strong></span><br />Understand main ideas and relevant details in short texts and audiovisual materials about destinations, travel and sustainability.<br />Use travel and environment vocabulary to describe places, transport, activities and responsible habits.<br />Talk about plans, express preferences, compare options and negotiate decisions politely.<br />Write a clear three-day itinerary and practical recommendations using suitable connectors and language forms.<br />Create a multimodal travel guide, selecting and acknowledging digital resources responsibly.<br />Present the guide orally and respond to questions from classmates.<br />Reflect on individual contributions, teamwork and progress in English.</p>\n<p><br /><span style=\"color: #34495e;\"><strong>Saberes y contenidos</strong></span><br /><strong>Léxico:</strong> transport, accommodation, landmarks, directions, activities, local culture, waste, recycling, carbon footprint, sustainable tourism. <strong>Funciones</strong>: describing a destination, giving directions, making suggestions, expressing preferences and opinions, agreeing/disagreeing and giving advice<strong>. Gramática:</strong> be going to, present continuous for plans, should/shouldn't, must/mustn't, comparatives/superlatives, imperatives and sequence connectors.<strong> Destrezas:</strong> reading, listening, spoken interaction, spoken production, writing and mediation.</p>\n<p><em>La codificación final de competencias específicas, criterios oficiales y saberes básicos debe contrastarse con el currículo vigente de Andalucía y la programación didáctica del centro. Los códigos de la tabla siguiente se reproducen tal como aparecen en la tarea 6.1 aportada; no se han sustituido por otros.</em></p>\n<p><br /><strong>Relación de tareas y criterios de evaluación (Tarea 6.1)</strong></p>\n<table border=\"1\" style=\"width: 99.9791%;\">\n<tbody>\n<tr>\n<td style=\"width: 25.047%; text-align: center;\"><strong>TAREA</strong></td>\n<td style=\"width: 25.047%; text-align: center;\"><strong>CRITERIOS INDICADOS EN EL DOCUMENTO</strong></td>\n<td style=\"width: 25.047%; text-align: center;\"><strong>AGRUPAMIENTO/TIEMPO</strong></td>\n<td style=\"width: 25.047%; text-align: center;\"><strong>HERRAMIENTAS SUGERIDAS</strong></td>\n</tr>\n<tr>\n<td style=\"width: 25.047%;\"><em><strong>1. Welcome, travellers! Activación y vocabulario.</strong></em></td>\n<td style=\"width: 25.047%;\">1.1.a. Comprensión del sentido global de textos orales, escritos y multimodales breves y sencillos.</td>\n<td style=\"width: 25.047%;\">Individual y parejas · 55 min.</td>\n<td style=\"width: 25.047%;\">eXeLearning; Wordwall; presentación visual de imágenes.</td>\n</tr>\n<tr>\n<td style=\"width: 25.047%;\"><em><strong>2. Choose your destination. Lectura, contraste y comparación de ciudades.</strong></em></td>\n<td style=\"width: 25.047%;\">1.1.a. y 1.2.a. Comprensión de textos y selección de estrategias para identificar información relevante.</td>\n<td style=\"width: 25.047%;\">Individual y parejas · 55 min.</td>\n<td style=\"width: 25.047%;\">Google Maps; webs oficiales de turismo y transporte; Google Docs.</td>\n</tr>\n<tr>\n<td style=\"width: 25.047%;\"><em><strong>3. Let's make a plan. Negociación de decisiones.</strong></em></td>\n<td style=\"width: 25.047%;\">3.1.a. y 3.2.a. Participación en interacciones orales y estrategias para iniciar y mantener conversaciones sencillas.</td>\n<td style=\"width: 25.047%;\">Equipos heterogéneos de 3–4 · 55 min.</td>\n<td style=\"width: 25.047%;\">Google Docs; diccionarios digitales y glosarios.</td>\n</tr>\n<tr>\n<td style=\"width: 25.047%;\"><em><strong>4. Three days in one city. Elaboración del itinerario.</strong></em></td>\n<td style=\"width: 25.047%;\">2.2.a. Producción de textos escritos breves y sencillos, planificados y adecuados a la finalidad comunicativa.</td>\n<td style=\"width: 25.047%;\">Equipos heterogéneos de 3–4 · 55 min.</td>\n<td style=\"width: 25.047%;\">Google Docs; Google Maps.</td>\n</tr>\n<tr>\n<td style=\"width: 25.047%;\"><em><strong>5. Be a responsible traveller. Decálogo de turismo responsable.</strong></em></td>\n<td style=\"width: 25.047%;\">1.1.a. y 2.2.a. Comprensión de textos cotidianos y producción de recomendaciones escritas sencillas.</td>\n<td style=\"width: 25.047%;\">Individual y equipos de 3–4 · 55 min.</td>\n<td style=\"width: 25.047%;\">eXeLearning; Wordwall; Google Docs.</td>\n</tr>\n<tr>\n<td style=\"width: 25.047%;\"><em><strong>6. Build your travel guide. Creación de la guía.</strong></em></td>\n<td style=\"width: 25.047%;\">2.2.a. y 4.1.a. Producción de textos escritos y mediación mediante selección, reformulación y transmisión de información relevante.</td>\n<td style=\"width: 25.047%;\">Equipos heterogéneos de 3–4 · 55 min.</td>\n<td style=\"width: 25.047%;\">Canva o Genially; Google Maps; bancos de imágenes libres de derechos.</td>\n</tr>\n<tr>\n<td style=\"width: 25.047%;\"><em><strong>7. Present your adventure. Presentación oral y coevaluación.</strong></em></td>\n<td style=\"width: 25.047%;\">2.1.a. y 3.1.a. Producción oral e interacción en conversaciones sencillas, respetando normas de cortesía.</td>\n<td style=\"width: 25.047%;\">Equipos de 3–4 y grupo-clase · 55 min.</td>\n<td style=\"width: 25.047%;\">Canva, Genially o Google Slides; proyector y pizarra digital.</td>\n</tr>\n<tr>\n<td style=\"width: 25.047%;\"><em><strong>8. Reflect, improve and celebrate. Revisión y reflexión.</strong></em></td>\n<td style=\"width: 25.047%;\">5.3.a. Identificación de progresos y dificultades en el proceso de aprendizaje de la lengua extranjera.</td>\n<td style=\"width: 25.047%;\">Individual y equipos de 3–4 · 55 min.</td>\n<td style=\"width: 25.047%;\">Google Forms; Google Docs; rúbrica digital o impresa.</td>\n</tr>\n</tbody>\n</table>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxj8kyhu-ek2pqkost</odePageId>
+      <odeBlockId>block-mxka1di0-ulzyuv8iv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8kyhu-ek2pqkost</odePageId>
+          <odeBlockId>block-mxka1di0-ulzyuv8iv</odeBlockId>
+          <odeIdeviceId>idevice-1797071611032-bs3uypshs</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="color: #34495e;"><strong>DUA y atención a la diversidad</strong></span></p>
+<p><span style="color: #34495e;"><strong></strong></span></p>
+<p><span style="color: #000000;"><strong>Múltiples formas de implicación:</strong> Elección entre varias ciudades; roles de equipo; metas cortas; conexión con intereses; opción digital o impresa.</span></p>
+<p><span style="color: #000000;"><strong>Múltiples formas de representación: </strong>Textos breves, imágenes, mapas, audio opcional, glosario visual, instrucciones por pasos y modelos.</span><span style="color: #000000;">Múltiples formas de acción y expresión: Guía digital o en papel; exposición con tarjetas; reparto flexible de roles; grabación oral si está justificada y es viable.</span></p>
+<p><span style="color: #000000;"><br /><strong>Apoyos graduados:</strong> Plantillas, frases iniciadoras, listas de comprobación, parejas de apoyo, tiempo adicional y ampliación.</span></p>
+<p><span style="color: #000000;"><br /><strong>Accesibilidad: </strong>Contraste, tipografía legible, encabezados, texto alternativo, subtítulos/transcripciones y no depender solo del color.</span></p>
+<p><span style="color: #000000;"></span></p>
+<p><span style="color: #000000;"></span></p>
+<p><span style="color: #000000;"></span></p>
+<p><span style="color: #34495e;"><strong>Gestión de la incertidumbre y problemas técnicos</strong></span><br />Comprobar dispositivos, conexión y disponibilidad de herramientas antes de cada sesión. Preparar mapas descargados, fichas impresas, plantillas en papel y presentaciones locales. Fomentar ayuda entre iguales, instrucciones claras y resolución autónoma de dificultades. Revisar tras cada sesión qué incidencias han surgido y adaptar la planificación.</p>
+<p><span style="color: #34495e;"><strong>Ecosistema digital</strong></span><br />Utilizar el LMS o plataforma aprobada por el centro para distribuir el recurso, compartir documentos de planificación, recoger borradores, dar retroalimentación, alojar productos finales y conservar evidencias de aprendizaje. Emplear cuentas y herramientas autorizadas y evitar datos personales innecesarios.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797071611032-bs3uypshs","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"color: #34495e;\"><strong>DUA y atención a la diversidad</strong></span></p>\n<p><span style=\"color: #34495e;\"><strong></strong></span></p>\n<p><span style=\"color: #000000;\"><strong>Múltiples formas de implicación:</strong> Elección entre varias ciudades; roles de equipo; metas cortas; conexión con intereses; opción digital o impresa.</span></p>\n<p><span style=\"color: #000000;\"><strong>Múltiples formas de representación: </strong>Textos breves, imágenes, mapas, audio opcional, glosario visual, instrucciones por pasos y modelos.</span><span style=\"color: #000000;\">Múltiples formas de acción y expresión: Guía digital o en papel; exposición con tarjetas; reparto flexible de roles; grabación oral si está justificada y es viable.</span></p>\n<p><span style=\"color: #000000;\"><br /><strong>Apoyos graduados:</strong> Plantillas, frases iniciadoras, listas de comprobación, parejas de apoyo, tiempo adicional y ampliación.</span></p>\n<p><span style=\"color: #000000;\"><br /><strong>Accesibilidad: </strong>Contraste, tipografía legible, encabezados, texto alternativo, subtítulos/transcripciones y no depender solo del color.</span></p>\n<p><span style=\"color: #000000;\"></span></p>\n<p><span style=\"color: #000000;\"></span></p>\n<p><span style=\"color: #000000;\"></span></p>\n<p><span style=\"color: #34495e;\"><strong>Gestión de la incertidumbre y problemas técnicos</strong></span><br />Comprobar dispositivos, conexión y disponibilidad de herramientas antes de cada sesión. Preparar mapas descargados, fichas impresas, plantillas en papel y presentaciones locales. Fomentar ayuda entre iguales, instrucciones claras y resolución autónoma de dificultades. Revisar tras cada sesión qué incidencias han surgido y adaptar la planificación.</p>\n<p><span style=\"color: #34495e;\"><strong>Ecosistema digital</strong></span><br />Utilizar el LMS o plataforma aprobada por el centro para distribuir el recurso, compartir documentos de planificación, recoger borradores, dar retroalimentación, alojar productos finales y conservar evidencias de aprendizaje. Emplear cuentas y herramientas autorizadas y evitar datos personales innecesarios.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8l8wu-y07frmusc</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>15. COMUNIDAD Y COMUNICACIÓN</pageName>
+  <odeNavStructureOrder>16</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>15. COMUNIDAD Y COMUNICACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>15. COMUNIDAD Y COMUNICACIÓN</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8l8wu-y07frmusc</odePageId>
+      <odeBlockId>block-mxka5ouf-2xid1akq7</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8l8wu-y07frmusc</odePageId>
+          <odeBlockId>block-mxka5ouf-2xid1akq7</odeBlockId>
+          <odeIdeviceId>idevice-1797071812358-x3hifzno6</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong>Foro 2.2 · English Speaking Cities (CEDEC)</strong><br />Se seleccionó la propuesta English Speaking Cities, de CEDEC, para trabajar Inglés en 3.º de ESO mediante ABP y acercar al alumnado a ciudades y culturas. El alumnado investiga, realiza tareas y elabora producciones con una finalidad comunicativa real. La elección se justifica por su potencial motivador, el trabajo cooperativo y la integración de destrezas lingüísticas y competencia digital.</p>
+<p><strong>Consultar English Speaking Cities – CEDEC</strong></p>
+<p><strong>Foro 3.A · Plan de comunicación del centro</strong><br />Profesorado: Microsoft Teams para equipos, reuniones, documentos y canales por departamentos o proyectos. Acordar normas para evitar exceso de notificaciones y ofrecer formación.<br />Profesorado–alumnado: Moodle para materiales, tareas, fechas, dudas y retroalimentación. Mantener una estructura común y alternativas ante barreras de acceso.<br />Profesorado–familias: plataforma institucional, como iPasen en Andalucía, complementada con tutorías presenciales o telefónicas cuando convenga. Ofrecer apoyo a familias con menor competencia digital.<br />Normas transversales: privacidad, netiqueta, horarios de comunicación, accesibilidad y elección de la herramienta según la finalidad.</p>
+<p><strong>Foro 4.A · Herramienta para el producto final</strong><br />Se propone Genially para crear presentaciones interactivas, infografías y carteles que combinen texto, imágenes, vídeos, enlaces y elementos interactivos. Antes de usarla, se comprobarán edad, accesibilidad, protección de datos, dispositivos y conectividad. Se ofrecerán demostración, plantilla, apoyos y alternativas sin conexión. La herramienta debe estar al servicio de los objetivos de aprendizaje.</p>
+<p><strong>Reflexión sobre la práctica docente</strong><br />La integración digital se planifica desde la finalidad pedagógica. Se valorará si las herramientas facilitan comunicación, colaboración, creación de contenido de calidad, participación segura y gestión de la identidad digital. Tras la implementación, se revisarán la participación equitativa, los apoyos DUA, los resultados y las incidencias técnicas para introducir mejoras.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797071812358-x3hifzno6","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong>Foro 2.2 · English Speaking Cities (CEDEC)</strong><br />Se seleccionó la propuesta English Speaking Cities, de CEDEC, para trabajar Inglés en 3.º de ESO mediante ABP y acercar al alumnado a ciudades y culturas. El alumnado investiga, realiza tareas y elabora producciones con una finalidad comunicativa real. La elección se justifica por su potencial motivador, el trabajo cooperativo y la integración de destrezas lingüísticas y competencia digital.</p>\n<p><strong>Consultar English Speaking Cities – CEDEC</strong></p>\n<p><strong>Foro 3.A · Plan de comunicación del centro</strong><br />Profesorado: Microsoft Teams para equipos, reuniones, documentos y canales por departamentos o proyectos. Acordar normas para evitar exceso de notificaciones y ofrecer formación.<br />Profesorado–alumnado: Moodle para materiales, tareas, fechas, dudas y retroalimentación. Mantener una estructura común y alternativas ante barreras de acceso.<br />Profesorado–familias: plataforma institucional, como iPasen en Andalucía, complementada con tutorías presenciales o telefónicas cuando convenga. Ofrecer apoyo a familias con menor competencia digital.<br />Normas transversales: privacidad, netiqueta, horarios de comunicación, accesibilidad y elección de la herramienta según la finalidad.</p>\n<p><strong>Foro 4.A · Herramienta para el producto final</strong><br />Se propone Genially para crear presentaciones interactivas, infografías y carteles que combinen texto, imágenes, vídeos, enlaces y elementos interactivos. Antes de usarla, se comprobarán edad, accesibilidad, protección de datos, dispositivos y conectividad. Se ofrecerán demostración, plantilla, apoyos y alternativas sin conexión. La herramienta debe estar al servicio de los objetivos de aprendizaje.</p>\n<p><strong>Reflexión sobre la práctica docente</strong><br />La integración digital se planifica desde la finalidad pedagógica. Se valorará si las herramientas facilitan comunicación, colaboración, creación de contenido de calidad, participación segura y gestión de la identidad digital. Tras la implementación, se revisarán la participación equitativa, los apoyos DUA, los resultados y las incidencias técnicas para introducir mejoras.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxj8lj15-gmykcse4x</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>16. CRÉDITOS Y METADATOS</pageName>
+  <odeNavStructureOrder>17</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>16. CRÉDITOS Y METADATOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>16. CRÉDITOS Y METADATOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxj8lj15-gmykcse4x</odePageId>
+      <odeBlockId>block-mxka6r4l-ojen9m94v</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxj8lj15-gmykcse4x</odePageId>
+          <odeBlockId>block-mxka6r4l-ojen9m94v</odeBlockId>
+          <odeIdeviceId>idevice-1797071861972-vm57gc8ko</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <h3><span style="color: #34495e;"><strong>Créditos, licencias y metadatos</strong></span></h3>
+<p><span style="color: #34495e;"><strong></strong></span></p>
+<p><span style="color: #34495e;"><strong>Titulo: Travel Smart, Travel Green! Plan a sustainable city break</strong></span></p>
+<p><span style="color: #34495e;"><strong>Autora: Lucía García Carreras</strong></span></p>
+<p><span style="color: #34495e;"><strong>Descripción: REA de Inglés para 3.º ESO sobre turismo sostenible, comunicación, cooperación y ciudadanía digital.</strong></span></p>
+<p><span style="color: #34495e;"><strong>Idioma: Inglés &amp; Español</strong></span></p>
+<p><span style="color: #34495e;"><strong>Palabras clave: Inglés, 3.º ESO, turismo sostenible, ABP, DUA, ciudadanía digital, eXeLearning.</strong></span></p>
+<p><span style="color: #34495e;"><strong></strong></span></p>
+<p><span style="color: #34495e;"><strong></strong></span></p>
+<p><span style="color: #34495e;"><strong>Recursos y atribuciones<br /></strong><span style="color: #000000;">Infografía “Be Safe Online!”: imagen aportada en los materiales del curso; autoría y licencia de publicación deben confirmarse antes de difusión pública.</span><br /><span style="color: #000000;">Foro 2.2: CEDEC, “English Speaking Cities”, enlace indicado en el apartado Comunidad.</span><br /><span style="color: #000000;">Herramientas y sitios web externos: Visit Europe, Google Maps, BBC Learning English, British Council Teens, WordReference, YouGlish, Write &amp; Improve, Canva, Genially, European Environment Agency y UN Tourism. Se enlazan a sus sitios oficiales; cada contenido externo conserva sus propias condiciones.</span><br /><span style="color: #000000;">Textos, actividades, tablas y secuencia: elaborados a partir de los documentos aportados por la autora y reorganizados para este recurso.</span></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797071861972-vm57gc8ko","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<h3><span style=\"color: #34495e;\"><strong>Créditos, licencias y metadatos</strong></span></h3>\n<p><span style=\"color: #34495e;\"><strong></strong></span></p>\n<p><span style=\"color: #34495e;\"><strong>Titulo: Travel Smart, Travel Green! Plan a sustainable city break</strong></span></p>\n<p><span style=\"color: #34495e;\"><strong>Autora: Lucía García Carreras</strong></span></p>\n<p><span style=\"color: #34495e;\"><strong>Descripción: REA de Inglés para 3.º ESO sobre turismo sostenible, comunicación, cooperación y ciudadanía digital.</strong></span></p>\n<p><span style=\"color: #34495e;\"><strong>Idioma: Inglés &amp; Español</strong></span></p>\n<p><span style=\"color: #34495e;\"><strong>Palabras clave: Inglés, 3.º ESO, turismo sostenible, ABP, DUA, ciudadanía digital, eXeLearning.</strong></span></p>\n<p><span style=\"color: #34495e;\"><strong></strong></span></p>\n<p><span style=\"color: #34495e;\"><strong></strong></span></p>\n<p><span style=\"color: #34495e;\"><strong>Recursos y atribuciones<br /></strong><span style=\"color: #000000;\">Infografía “Be Safe Online!”: imagen aportada en los materiales del curso; autoría y licencia de publicación deben confirmarse antes de difusión pública.</span><br /><span style=\"color: #000000;\">Foro 2.2: CEDEC, “English Speaking Cities”, enlace indicado en el apartado Comunidad.</span><br /><span style=\"color: #000000;\">Herramientas y sitios web externos: Visit Europe, Google Maps, BBC Learning English, British Council Teens, WordReference, YouGlish, Write &amp; Improve, Canva, Genially, European Environment Agency y UN Tourism. Se enlazan a sus sitios oficiales; cada contenido externo conserva sus propias condiciones.</span><br /><span style=\"color: #000000;\">Textos, actividades, tablas y secuencia: elaborados a partir de los documentos aportados por la autora y reorganizados para este recurso.</span></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
